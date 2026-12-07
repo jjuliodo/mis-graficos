@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -18,12 +19,21 @@
             width: 100%;
             display: flex;
             justify-content: center;
+            align-items: flex-start;
         }
 
         .contenedor-grafico img {
-            width: 100%;
+            width: 85%;
+            max-width: 1000px;
             height: auto;
+            object-fit: contain;
             display: block;
+        }
+
+        @media (max-width: 600px) {
+            .contenedor-grafico img {
+                width: 100%;
+            }
         }
     </style>
 </head>
@@ -34,6 +44,7 @@
     </div>
 </body>
 </html>
+
 
     </div>
 </body>
